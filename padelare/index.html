@@ -230,8 +230,9 @@ footer a{color:var(--dim)}
 <li>Prepara la partita in Gioca e tocca “Salva per dopo”, con data e ora se vuoi</li>
 <li>Le trovi in cima a Partite, sopra quelle già giocate</li>
 <li>“Gioca” carica tutto, anche sull'Apple Watch</li>
-<li>Poco prima dell'ora, Gioca ti propone di caricarla</li>
+<li>Da 3 ore prima Gioca ti propone di caricarla; sull'Apple Watch compare 15 minuti prima</li>
 <li>Quando la partita inizia, sparisce dalla lista</li>
+<li>15 minuti dopo l'ora, se non è iniziata, diventa “Non giocata”; 7 giorni dopo si cancella da sola</li>
 </ul></article>
 <article class="feature si" id="f-rules"><h3 data-t="fun.1h">Regole e formati</h3><ul data-t="fun.1">
 <li>Regola sul 40-40: Killer Point, un vantaggio poi Killer Point, Star Point, vantaggi illimitati</li>
@@ -278,6 +279,13 @@ footer a{color:var(--dim)}
 </ul></article>
 </div>
 <div class="stats">
+<img class="phone" data-img="iphone-partite" src="img/it-iphone-partite.png" width="560" height="1217" alt="Partite: le partite pianificate in cima, pronte da giocare" data-alt="alt.iphonePartite" loading="lazy">
+<div class="si" id="f-planned-more">
+<h3 data-t="fun.planH">Prepara oggi, gioca un altro giorno</h3>
+<p data-t="fun.planP">Giocatori, regole, circolo e racchetta pronti in cima a Partite. Il giorno della partita tocchi “Gioca” e sei in campo, anche con l'Apple Watch.</p>
+</div>
+</div>
+<div class="stats">
 <img class="phone" data-img="iphone-statistiche" src="img/it-iphone-statistiche.png" width="560" height="1217" alt="Statistiche: vittorie per mese, ultime 10 partite, servizio" data-alt="alt.iphoneStat" loading="lazy">
 <div class="si" id="f-stats">
 <h3 data-t="fun.statsH">Le statistiche che contano nel padel</h3>
@@ -294,7 +302,7 @@ footer a{color:var(--dim)}
 <div class="tips">
 <div class="si"><span class="tag">WATCH</span><span data-t="tr.1">Tocca la <strong>durata</strong> in alto: la voce ripete il punteggio.</span></div>
 <div class="si"><span class="tag">WATCH · IPHONE</span><span data-t="tr.2"><strong>Tieni premuto un nome</strong> sul campo: quel giocatore serve per primo.</span></div>
-<div class="si" id="t-undo"><span class="tag">WATCH</span><span data-t="tr.3">La <strong>freccia</strong> a destra della fascia dei set annulla l'ultimo punto.</span></div>
+<div class="si" id="t-undo"><span class="tag">WATCH</span><span data-t="tr.3">Per <strong>annullare l'ultimo punto</strong>: dito verso sinistra sul punteggio, oppure dal menu.</span></div>
 <div class="si"><span class="tag grey">IPHONE</span><span data-t="tr.4">Sul punteggio: <strong>scorri a sinistra</strong> per annullare, <strong>a destra</strong> per i comandi. Gira il telefono per vederlo in orizzontale.</span></div>
 <div class="si"><span class="tag grey" data-t="tr.tagWarm">RISCALDAMENTO</span><span data-t="tr.5">Puoi <strong>cambiare chi serve</strong> prima di iniziare la partita, senza ricominciare.</span></div>
 <div class="si"><span class="tag grey" data-t="tr.tagHist">PARTITE</span><span data-t="tr.6"><strong>Rivincita</strong> apre Gioca con gli stessi giocatori e regole: cambi quello che vuoi e giochi. <strong>Aggiungi partita</strong> per inserirne una a mano.</span></div>
@@ -317,11 +325,12 @@ footer a{color:var(--dim)}
 <details id="q-voice" class="si"><summary><span data-t="faq.q7">La voce sembra metallica</span><span class="plus" aria-hidden="true">+</span></summary><p data-t="faq.a7">Scarica una voce migliorata: Impostazioni dell'iPhone › Accessibilità › Contenuto letto › Voci, scegli la lingua e una voce “Migliorata” o “Premium”.</p></details>
 <details id="q-health" class="si"><summary><span data-t="faq.q8">A cosa serve il permesso Salute?</span><span class="plus" aria-hidden="true">+</span></summary><p data-t="faq.a8">A salvare la partita come allenamento (calorie, battito, anelli). Padelare lo chiede la prima volta che apri l'app, non quando sei già in campo. Se non lo dai, funziona lo stesso, senza allenamento.</p></details>
 <details id="q-delete" class="si"><summary><span data-t="faq.q9">Come elimino una partita?</span><span class="plus" aria-hidden="true">+</span></summary><p data-t="faq.a9">In Partite, apri la partita e scegli “Elimina partita”. Le statistiche si aggiornano da sole.</p></details>
+<details id="q-archive" class="si"><summary><span data-t="faq.q15">Come tolgo un giocatore o un circolo?</span><span class="plus" aria-hidden="true">+</span></summary><p data-t="faq.a15">In Impostazioni › Giocatori e circoli, scorri sul nome. Se non ha partite, scegli “Elimina”. Se ha già partite, scegli “Archivia”: resta nelle partite e nelle statistiche, ma non lo vedi più in Gioca e sul Watch. Gli archiviati sono in fondo all’elenco, con “Riattiva”. Se rinomini un giocatore o un circolo, il nuovo nome vale anche nelle partite già giocate.</p></details>
 <details id="q-result" class="si"><summary><span data-t="faq.q10">Come si decide il risultato?</span><span class="plus" aria-hidden="true">+</span></summary><p data-t="faq.a10">Con la stessa regola di Playtomic, sia per le partite dal vivo sia per quelle aggiunte a mano: vince chi ha più set finiti; sull'1-1 decide il set non finito; se sono pari è pareggio. Senza nessun set finito la partita è interrotta e non conta nelle statistiche.</p></details>
 <details id="q-racket" class="si"><summary><span data-t="faq.q11">Racchette: da dove viene il riferimento?</span><span class="plus" aria-hidden="true">+</span></summary><p data-t="faq.a11">Non esiste uno standard ufficiale. I negozi parlano di 12–18 mesi se giochi una volta a settimana, e altre fonti di 70–100 ore prima che il nucleo si stanchi. Per questo Padelare mostra ore e mesi, e i limiti li decidi tu. Conta solo le partite registrate in Padelare.</p></details>
 <details id="q-update" class="si"><summary><span data-t="faq.q12">Come so se c'è una nuova versione?</span><span class="plus" aria-hidden="true">+</span></summary><p data-t="faq.a12">Dalla versione 1.3, sull'iPhone compare un avviso quando sull'App Store c'è un aggiornamento, con “Aggiorna” e “Più tardi” (lo nasconde per 3 giorni). Mai durante una partita.</p></details>
 <details id="q-search" class="si"><summary><span data-t="faq.q13">Non trovo Padelare cercandolo nell'App Store</span><span class="plus" aria-hidden="true">+</span></summary><p data-t="faq.a13">L'App Store a volte corregge “padelare” in “padel” e mostra altre app. Usa il pulsante “Scarica sull'App Store” in cima a questa pagina, oppure fatti mandare il link da un amico.</p></details>
-<details id="q-planned" class="si"><summary><span data-t="faq.q14">Posso preparare una partita per un altro giorno?</span><span class="plus" aria-hidden="true">+</span></summary><p data-t="faq.a14">Sì. In Gioca scegli giocatori, regole, circolo e racchetta, poi tocca “Salva per dopo” (data e ora sono facoltative; un giocatore può restare da definire). La partita compare in cima a Partite: il giorno della partita tocca “Gioca” e ritrovi tutto, anche sull'Apple Watch. Quando inizia, sparisce dalla lista; se non la giochi, dopo qualche giorno si cancella da sola.</p></details>
+<details id="q-planned" class="si"><summary><span data-t="faq.q14">Posso preparare una partita per un altro giorno?</span><span class="plus" aria-hidden="true">+</span></summary><p data-t="faq.a14">Sì. In Gioca scegli giocatori, regole, circolo e racchetta, poi tocca “Salva per dopo” (data e ora sono facoltative; un giocatore può restare da definire). La partita compare in cima a Partite: il giorno della partita tocca “Gioca” e ritrovi tutto, anche sull'Apple Watch. Quando inizia, sparisce dalla lista. Se 15 minuti dopo l'ora non è ancora iniziata, diventa grigia, “Non giocata” (se hai messo solo la data, a fine giornata); 7 giorni dopo la data si cancella da sola. Senza data resta finché non la elimini.</p></details>
 </div>
 </section>
 
@@ -416,7 +425,7 @@ footer a{color:var(--dim)}
       "tr.sub": "Gestos e funções escondidas que economizam tempo na quadra.",
       "tr.1": "Toque na <strong>duração</strong> no alto: a voz repete o placar.",
       "tr.2": "<strong>Toque e segure um nome</strong> na quadra: esse jogador saca primeiro.",
-      "tr.3": "A <strong>seta</strong> à direita da faixa dos sets desfaz o último ponto.",
+      "tr.3": "Para <strong>desfazer o último ponto</strong>: deslize o dedo para a esquerda no placar, ou use o menu.",
       "tr.4": "No placar: <strong>deslize para a esquerda</strong> para desfazer, <strong>para a direita</strong> para os comandos. Gire o celular para ver na horizontal.",
       "tr.tagWarm": "AQUECIMENTO",
       "tr.5": "Você pode <strong>mudar quem saca</strong> antes de começar a partida, sem recomeçar.",
@@ -444,6 +453,8 @@ footer a{color:var(--dim)}
       "faq.a8": "Para salvar a partida como treino (calorias, batimentos, anéis). O Padelare pede na primeira vez que você abre o app, não quando já está na quadra. Se você não permitir, funciona do mesmo jeito, sem treino.",
       "faq.q9": "Como excluo uma partida?",
       "faq.a9": "Em Partidas, abra a partida e escolha “Excluir partida”. As estatísticas se atualizam sozinhas.",
+      "faq.q15": "Como tiro um jogador ou um clube?",
+      "faq.a15": "Em Ajustes › Jogadores e clubes, deslize sobre o nome. Se não tiver partidas, escolha “Excluir”. Se já tiver partidas, escolha “Arquivar”: continua nas partidas e nas estatísticas, mas não aparece mais em Jogar nem no Watch. Os arquivados ficam no fim da lista, com “Reativar”. Se você renomear um jogador ou um clube, o novo nome vale também nas partidas já jogadas.",
       "faq.q10": "Como se decide o resultado?",
       "faq.a10": "Com a mesma regra do Playtomic, tanto nas partidas ao vivo quanto nas adicionadas à mão: ganha quem tem mais sets terminados; no 1 a 1 decide o set não terminado; se estiverem iguais, é empate. Sem nenhum set terminado, a partida fica interrompida e não conta nas estatísticas.",
       "faq.q11": "Raquetes: de onde vem a referência?",
@@ -453,9 +464,12 @@ footer a{color:var(--dim)}
       "faq.q13": "Não encontro o Padelare buscando na App Store",
       "faq.a13": "Às vezes a App Store corrige “padelare” para “padel” e mostra outros apps. Use o botão “Baixar na App Store” no alto desta página, ou peça o link a um amigo.",
       "fun.8h": "Partidas planejadas",
-      "fun.8": "<li>Prepare a partida em Jogar e toque em “Salvar para depois”, com data e hora se quiser</li><li>Ficam no topo de Partidas, acima das já jogadas</li><li>“Jogar” carrega tudo, também no Apple Watch</li><li>Pouco antes da hora, Jogar sugere carregá-la</li><li>Quando a partida começa, sai da lista</li>",
+      "fun.planH": "Prepare hoje, jogue outro dia",
+      "fun.planP": "Jogadores, regras, clube e raquete prontos no topo de Partidas. No dia, toque em “Jogar” e já está em quadra, também com o Apple Watch.",
+      "alt.iphonePartite": "Partidas: as partidas planejadas no topo, prontas para jogar",
+      "fun.8": "<li>Prepare a partida em Jogar e toque em “Salvar para depois”, com data e hora se quiser</li><li>Ficam no topo de Partidas, acima das já jogadas</li><li>“Jogar” carrega tudo, também no Apple Watch</li><li>A partir de 3 horas antes, Jogar sugere carregá-la; no Apple Watch ela aparece 15 minutos antes</li><li>Quando a partida começa, sai da lista</li><li>15 minutos depois do horário, se não começou, vira “Não jogada”; 7 dias depois some sozinha</li>",
       "faq.q14": "Posso preparar uma partida para outro dia?",
-      "faq.a14": "Sim. Em Jogar escolha jogadores, regras, clube e raquete e toque em “Salvar para depois” (data e hora são opcionais; um jogador pode ficar a definir). A partida aparece no topo de Partidas: no dia, toque em “Jogar” e está tudo pronto, também no Apple Watch. Quando começa, sai da lista; se não for jogada, some sozinha depois de alguns dias.",
+      "faq.a14": "Sim. Em Jogar escolha jogadores, regras, clube e raquete e toque em “Salvar para depois” (data e hora são opcionais; um jogador pode ficar a definir). A partida aparece no topo de Partidas: no dia, toque em “Jogar” e está tudo pronto, também no Apple Watch. Quando começa, sai da lista. Se 15 minutos depois do horário ainda não começou, fica cinza, “Não jogada” (se você pôs só a data, no fim do dia); 7 dias depois da data some sozinha. Sem data, fica até você excluir.",
       "con.h": "Ideias ou problemas?",
       "con.p": "Use “Enviar feedback” nos Ajustes do app, ou escreva para a gente. Lemos tudo.",
       "con.privacy": "Privacidade",
@@ -483,7 +497,7 @@ footer a{color:var(--dim)}
       "come.h": "Cómo funciona",
       "come.sub": "Cuatro pasos, de la pista a tus partidos.",
       "come.1t": "Prepara el partido",
-      "come.1d": "Pon a los jugadores en pista, elige las reglas y quién saca (mantén pulsado un nombre, en el iPhone o en el Watch). Lo preparas en un dispositivo y lo encuentras listo en el otro. ¿Juegas otro día? <strong>Guardar para después</strong>.",
+      "come.1d": "Pon a los jugadores en pista, elige las reglas y quién saca (mantén pulsado un nombre, en el iPhone o en el Watch). Lo preparas en un dispositivo y lo encuentras listo en el otro. ¿Juegas otro día? <strong>Guardar para más tarde</strong>.",
       "come.2t": "Anota los puntos",
       "come.2d": "Desde el Watch (un toque nosotros, dos toques ellos), desde el iPhone o con un mando Bluetooth.",
       "come.3t": "Escucha el marcador",
@@ -524,7 +538,7 @@ footer a{color:var(--dim)}
       "tr.sub": "Gestos y funciones escondidas que ahorran tiempo en la pista.",
       "tr.1": "Toca la <strong>duración</strong> arriba: la voz repite el marcador.",
       "tr.2": "<strong>Mantén pulsado un nombre</strong> en la pista: ese jugador saca primero.",
-      "tr.3": "La <strong>flecha</strong> a la derecha de la franja de los sets deshace el último punto.",
+      "tr.3": "Para <strong>deshacer el último punto</strong>: desliza el dedo a la izquierda sobre el marcador, o usa el menú.",
       "tr.4": "En el marcador: <strong>desliza a la izquierda</strong> para deshacer y <strong>a la derecha</strong> para los controles. Gira el teléfono para verlo en horizontal.",
       "tr.tagWarm": "CALENTAMIENTO",
       "tr.5": "Puedes <strong>cambiar quién saca</strong> antes de empezar el partido, sin volver a empezar.",
@@ -552,6 +566,8 @@ footer a{color:var(--dim)}
       "faq.a8": "Para guardar el partido como entrenamiento (calorías, pulso, anillos). Padelare lo pide la primera vez que abres la app, no cuando ya estás en la pista. Si no lo das, funciona igual, sin entrenamiento.",
       "faq.q9": "¿Cómo elimino un partido?",
       "faq.a9": "En Partidos, abre el partido y elige «Eliminar partido». Las estadísticas se actualizan solas.",
+      "faq.q15": "¿Cómo quito a un jugador o un club?",
+      "faq.a15": "En Ajustes › Jugadores y clubes, desliza sobre el nombre. Si no tiene partidos, elige «Eliminar». Si ya tiene partidos, elige «Archivar»: sigue en los partidos y en las estadísticas, pero ya no aparece en Jugar ni en el Watch. Los archivados están al final de la lista, con «Reactivar». Si cambias el nombre de un jugador o un club, el nuevo nombre vale también en los partidos ya jugados.",
       "faq.q10": "¿Cómo se decide el resultado?",
       "faq.a10": "Con la misma regla que Playtomic, tanto en los partidos en directo como en los añadidos a mano: gana quien tiene más sets terminados; en el 1-1 decide el set sin terminar; si están igualados, es empate. Sin ningún set terminado, el partido queda interrumpido y no cuenta en las estadísticas.",
       "faq.q11": "Palas: ¿de dónde sale la referencia?",
@@ -561,9 +577,12 @@ footer a{color:var(--dim)}
       "faq.q13": "No encuentro Padelare buscando en el App Store",
       "faq.a13": "A veces el App Store corrige «padelare» por «padel» y muestra otras apps. Usa el botón «Descargar en el App Store» arriba en esta página, o pide el enlace a un amigo.",
       "fun.8h": "Partidos planificados",
-      "fun.8": "<li>Prepara el partido en Jugar y toca «Guardar para después», con fecha y hora si quieres</li><li>Aparecen arriba en Partidos, encima de los ya jugados</li><li>«Jugar» lo carga todo, también en el Apple Watch</li><li>Poco antes de la hora, Jugar te propone cargarlo</li><li>Cuando el partido empieza, sale de la lista</li>",
+      "fun.planH": "Prepáralo hoy, juega otro día",
+      "fun.planP": "Jugadores, reglas, club y pala listos arriba en Partidos. El día del partido tocas «Jugar» y a la pista, también con el Apple Watch.",
+      "alt.iphonePartite": "Partidos: los partidos planificados arriba, listos para jugar",
+      "fun.8": "<li>Prepara el partido en Jugar y toca «Guardar para más tarde», con fecha y hora si quieres</li><li>Aparecen arriba en Partidos, encima de los ya jugados</li><li>«Jugar» lo carga todo, también en el Apple Watch</li><li>Desde 3 horas antes, Jugar te propone cargarlo; en el Apple Watch aparece 15 minutos antes</li><li>Cuando el partido empieza, sale de la lista</li><li>15 minutos después de la hora, si no ha empezado, pasa a «No jugado»; a los 7 días se borra solo</li>",
       "faq.q14": "¿Puedo preparar un partido para otro día?",
-      "faq.a14": "Sí. En Jugar elige jugadores, reglas, club y pala, y toca «Guardar para después» (fecha y hora son opcionales; un jugador puede quedar por definir). El partido aparece arriba en Partidos: el día del partido toca «Jugar» y lo tienes todo listo, también en el Apple Watch. Cuando empieza, sale de la lista; si no lo juegas, se borra solo pasados unos días.",
+      "faq.a14": "Sí. En Jugar elige jugadores, reglas, club y pala, y toca «Guardar para más tarde» (fecha y hora son opcionales; un jugador puede quedar por definir). El partido aparece arriba en Partidos: el día del partido toca «Jugar» y lo tienes todo listo, también en el Apple Watch. Cuando empieza, sale de la lista. Si 15 minutos después de la hora aún no ha empezado, se pone gris, «No jugado» (si solo pusiste la fecha, al final del día); a los 7 días de la fecha se borra solo. Sin fecha, se queda hasta que lo borres.",
       "con.h": "¿Ideas o problemas?",
       "con.p": "Usa «Enviar comentarios» en los Ajustes de la app, o escríbenos. Lo leemos todo.",
       "con.privacy": "Privacidad",
@@ -632,7 +651,7 @@ footer a{color:var(--dim)}
       "tr.sub": "Hidden gestures and features that save time on court.",
       "tr.1": "Tap the <strong>duration</strong> at the top: the voice repeats the score.",
       "tr.2": "<strong>Touch and hold a name</strong> on the court: that player serves first.",
-      "tr.3": "The <strong>arrow</strong> on the right of the set strip undoes the last point.",
+      "tr.3": "To <strong>undo the last point</strong>: swipe left on the score, or use the menu.",
       "tr.4": "On the score: <strong>swipe left</strong> to undo, <strong>right</strong> for the controls. Turn the phone to see it in landscape.",
       "tr.tagWarm": "WARM-UP",
       "tr.5": "You can <strong>change who serves</strong> before starting the match, without starting over.",
@@ -660,6 +679,8 @@ footer a{color:var(--dim)}
       "faq.a8": "To save the match as a workout (calories, heart rate, rings). Padelare asks the first time you open the app, not when you're already on court. Without it, it works just the same, only without the workout.",
       "faq.q9": "How do I delete a match?",
       "faq.a9": "In Matches, open the match and choose “Delete match”. Statistics update by themselves.",
+      "faq.q15": "How do I remove a player or a club?",
+      "faq.a15": "In Settings › Players and clubs, swipe on the name. If it has no matches, choose “Delete”. If it already has matches, choose “Archive”: it stays in your matches and statistics, but no longer appears in Play or on the Watch. Archived ones are at the bottom of the list, with “Reactivate”. If you rename a player or a club, the new name also applies to matches already played.",
       "faq.q10": "How is the result decided?",
       "faq.a10": "With the same rule as Playtomic, for both live and manually added matches: whoever has more finished sets wins; at 1-1 the unfinished set decides; if level, it's a draw. With no finished set, the match counts as interrupted and isn't included in the statistics.",
       "faq.q11": "Rackets: where does the reference come from?",
@@ -669,9 +690,12 @@ footer a{color:var(--dim)}
       "faq.q13": "I can't find Padelare by searching the App Store",
       "faq.a13": "The App Store sometimes corrects “padelare” to “padel” and shows other apps. Use the “Download on the App Store” button at the top of this page, or ask a friend for the link.",
       "fun.8h": "Planned matches",
-      "fun.8": "<li>Set up the match in Play and tap “Save for later”, with a date and time if you like</li><li>They sit at the top of Matches, above the ones already played</li><li>“Play” loads everything, on the Apple Watch too</li><li>Shortly before the time, Play offers to load it</li><li>Once the match starts, it leaves the list</li>",
+      "fun.planH": "Set it up today, play another day",
+      "fun.planP": "Players, rules, club and racket ready at the top of Matches. On the day, tap “Play” and you're on court, Apple Watch included.",
+      "alt.iphonePartite": "Matches: planned matches at the top, ready to play",
+      "fun.8": "<li>Set up the match in Play and tap “Save for later”, with a date and time if you like</li><li>They sit at the top of Matches, above the ones already played</li><li>“Play” loads everything, on the Apple Watch too</li><li>From 3 hours before, Play offers to load it; on the Apple Watch it shows up 15 minutes before</li><li>Once the match starts, it leaves the list</li><li>15 minutes after the time, if it hasn't started, it turns “Not played”; 7 days later it deletes itself</li>",
       "faq.q14": "Can I set up a match for another day?",
-      "faq.a14": "Yes. In Play choose players, rules, club and racket, then tap “Save for later” (date and time are optional; a player can be left to decide). The match appears at the top of Matches: on the day, tap “Play” and everything is ready, on the Apple Watch too. Once it starts it leaves the list; if it isn't played, it deletes itself after a few days.",
+      "faq.a14": "Yes. In Play choose players, rules, club and racket, then tap “Save for later” (date and time are optional; a player can be left to decide). The match appears at the top of Matches: on the day, tap “Play” and everything is ready, on the Apple Watch too. Once it starts it leaves the list. If it hasn't started 15 minutes after the time, it turns grey, “Not played” (with only a date, at the end of the day); 7 days after the date it deletes itself. Without a date, it stays until you delete it.",
       "con.h": "Ideas or problems?",
       "con.p": "Use “Send feedback” in the app's Settings, or write to us. We read everything.",
       "con.privacy": "Privacy",
